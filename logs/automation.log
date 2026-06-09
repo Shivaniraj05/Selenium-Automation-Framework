@@ -1,0 +1,35 @@
+2026-06-09 22:17:20.737 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A20095\eclipse-workspace\DittoInsuranceAutomation\testng.xml
+
+2026-06-09 22:17:26.224 [main] INFO  testCases.PremiumValidationTest - ========== Premium Validation Test Started ==========
+2026-06-09 22:17:26.224 [main] INFO  testCases.PremiumValidationTest - Opening Home Page
+2026-06-09 22:17:32.841 [main] INFO  testCases.PremiumValidationTest - Plan Selected
+2026-06-09 22:17:34.418 [main] INFO  testCases.PremiumValidationTest - Personal Details Entered
+2026-06-09 22:17:34.603 [main] INFO  testCases.PremiumValidationTest - Navigated to Riders Page
+2026-06-09 22:17:36.579 [main] INFO  testCases.PremiumValidationTest - Navigated to Premium Summary Page
+2026-06-09 22:17:36.587 [main] INFO  testCases.PremiumValidationTest - Fetching Premium Details
+2026-06-09 22:17:36.856 [main] INFO  testCases.PremiumValidationTest - Base Premium : 10266.98
+2026-06-09 22:17:36.857 [main] INFO  testCases.PremiumValidationTest - Recommended Addons : 1000.38
+2026-06-09 22:17:36.857 [main] INFO  testCases.PremiumValidationTest - Other Addons : 492.1
+2026-06-09 22:17:36.857 [main] INFO  testCases.PremiumValidationTest - Expected Total : 11759.46
+2026-06-09 22:17:36.857 [main] INFO  testCases.PremiumValidationTest - Actual Total : 11759.46
+2026-06-09 22:17:36.857 [main] INFO  testCases.PremiumValidationTest - Premium validation passed successfully
+2026-06-09 22:17:36.857 [main] INFO  testCases.PremiumValidationTest - ========== Test Completed Successfully ==========
+2026-06-09 22:17:36.857 [main] INFO  testCases.PremiumValidationTest - ========== Premium Validation Test Finished ==========
+2026-06-09 22:18:55.724 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\A20095\eclipse-workspace\DittoInsuranceAutomation\testng.xml
+
+2026-06-09 22:18:58.011 [main] INFO  testCases.PremiumValidationTest - ========== Premium Validation Test Started ==========
+2026-06-09 22:18:58.012 [main] INFO  testCases.PremiumValidationTest - Opening Home Page
+2026-06-09 22:19:00.808 [main] INFO  testCases.PremiumValidationTest - Plan Selected
+2026-06-09 22:19:01.996 [main] INFO  testCases.PremiumValidationTest - Personal Details Entered
+2026-06-09 22:19:02.175 [main] INFO  testCases.PremiumValidationTest - Navigated to Riders Page
+2026-06-09 22:19:03.621 [main] INFO  testCases.PremiumValidationTest - Navigated to Premium Summary Page
+2026-06-09 22:19:03.631 [main] INFO  testCases.PremiumValidationTest - Fetching Premium Details
+2026-06-09 22:19:03.727 [main] INFO  testCases.PremiumValidationTest - Base Premium : 10266.98
+2026-06-09 22:19:03.727 [main] INFO  testCases.PremiumValidationTest - Recommended Addons : 1000.38
+2026-06-09 22:19:03.727 [main] INFO  testCases.PremiumValidationTest - Other Addons : 0.0
+2026-06-09 22:19:03.727 [main] INFO  testCases.PremiumValidationTest - Expected Total : 11267.359999999999
+2026-06-09 22:19:03.731 [main] INFO  testCases.PremiumValidationTest - Actual Total : 11267.36
+2026-06-09 22:19:03.733 [main] ERROR testCases.PremiumValidationTest - Assertion Failed: Premium Calculation Mismatch expected [11267.359999999999] but found [11267.36]
+2026-06-09 22:19:03.733 [main] INFO  testCases.PremiumValidationTest - ========== Premium Validation Test Finished ==========
